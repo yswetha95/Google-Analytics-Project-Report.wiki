@@ -10,21 +10,6 @@ CUSTOMER REVENUE PREDICTION
 
 
 
-
-
-
-
-
-
-
-Gayathri Thyagarajan
-Janani Vasudevan
-Janani Rangarajan
-Nandini Viswanathan
-Swetha Yantrapragada
-
-
-
 Contents
 1. Executive Summary:	3
 2. Project Background	3
